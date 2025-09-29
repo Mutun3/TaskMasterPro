@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskMaster Pro</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1><i class="fa-solid fa-check-double"></i> TaskMaster Pro</h1>
+  </header>
+
+  <main class="wrapper">
+    <div class="mode-switch">
+      <button id="mode-toggle"><i class="fa-solid fa-moon"></i></button>
+    </div>
+
+    <form class="task-form">
+      <label for="new-task" class="sr-only">Add Task</label>
+      <input type="text" id="new-task" placeholder="Write something to do...">
+      <button type="submit"><i class="fa-solid fa-plus"></i> Add</button>
+    </form>
+
+    <ul id="tasks"></ul>
+
+    <div class="view-filters">
+      <button data-view="all" class="active">All</button>
+      <button data-view="pending">Pending</button>
+      <button data-view="done">Done</button>
+    </div>
+
+    <footer class="bottom-bar">
+      <span id="remaining">0 pending</span>
+      <button class="purge"><i class="fa-solid fa-broom"></i> Remove Done</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
